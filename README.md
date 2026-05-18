@@ -3,7 +3,7 @@
 ![Image](https://github.com/user-attachments/assets/6bd17e2a-6740-47ce-bee0-99a2cad812b2)
 
 ### Funcionalidades
-<p>-Lambda em Golang</p>
-<p>-Provisionamento AWS com <b>Terraform</b> (API Gateway, Lambda, RDS)</p>
-<p>-CI/CD com Github Actions</p>
+<p>-Lambda em Golang.</p>
+<p>-Provisionamento AWS com <b>Terraform</b> (API Gateway, Lambda, RDS).</p>
+<p>-CI/CD com Github Actions.</p>
 
